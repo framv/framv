@@ -2,7 +2,7 @@
 
 > **settings**(`format`, `config`): [`ExportSettings`](../interfaces/ExportSettings.md)
 
-Defined in: [factory.ts:16](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/factory.ts#L16)
+Defined in: [factory.ts:16](https://github.com/framv/framv/blob/aa0249a9da6439b743ed280ea8871265893ea8a6/packages/core/src/factory.ts#L16)
 
 ## Parameters
 

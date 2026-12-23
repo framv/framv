@@ -1,6 +1,6 @@
 # Class: ElementExporter
 
-Defined in: [exporter.ts:29](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/exporter.ts#L29)
+Defined in: [exporter.ts:29](https://github.com/framv/framv/blob/aa0249a9da6439b743ed280ea8871265893ea8a6/packages/core/src/exporter.ts#L29)
 
 ## Constructors
 
@@ -18,7 +18,7 @@ Defined in: [exporter.ts:29](https://github.com/framv/framv/blob/9f350b4103b25a1
 
 > **export**(`element`, `settings`, `onProgress?`): `Promise`\<`Blob`\>
 
-Defined in: [exporter.ts:33](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/exporter.ts#L33)
+Defined in: [exporter.ts:33](https://github.com/framv/framv/blob/aa0249a9da6439b743ed280ea8871265893ea8a6/packages/core/src/exporter.ts#L33)
 
 #### Parameters
 
