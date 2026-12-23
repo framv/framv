@@ -1,6 +1,6 @@
 # Class: ElementFreezer
 
-Defined in: [freezer.ts:3](https://github.com/framv/framv/blob/e0057cb20a1ea7106ffac2cbb4631ba5d4d88bd2/packages/core/src/freezer.ts#L3)
+Defined in: [freezer.ts:3](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/freezer.ts#L3)
 
 ## Constructors
 
@@ -18,7 +18,7 @@ Defined in: [freezer.ts:3](https://github.com/framv/framv/blob/e0057cb20a1ea7106
 
 > **freezeAll**(`element`, `options?`): `Promise`\<`HTMLElement` \| `SVGSVGElement`\>
 
-Defined in: [freezer.ts:4](https://github.com/framv/framv/blob/e0057cb20a1ea7106ffac2cbb4631ba5d4d88bd2/packages/core/src/freezer.ts#L4)
+Defined in: [freezer.ts:4](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/freezer.ts#L4)
 
 #### Parameters
 

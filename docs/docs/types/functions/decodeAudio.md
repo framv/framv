@@ -2,7 +2,7 @@
 
 > **decodeAudio**(`el`): `Promise`\<`AudioBuffer` \| `null`\>
 
-Defined in: [audio.ts:9](https://github.com/framv/framv/blob/e0057cb20a1ea7106ffac2cbb4631ba5d4d88bd2/packages/core/src/audio.ts#L9)
+Defined in: [audio.ts:9](https://github.com/framv/framv/blob/9f350b4103b25a19638e4317a44b244ff43b1594/packages/core/src/audio.ts#L9)
 
 Lazily fetch + decode the audio file referenced by `el.src` into an AudioBuffer.
 

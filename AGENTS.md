@@ -72,46 +72,87 @@ Only include the scripts for the components you actually use. Each script auto-r
 ```html
 <!DOCTYPE html>
 <html>
-<head><meta charset="utf-8"><title>framv</title>
-<style>body{margin:0;background:#0d0d0d}</style>
-</head>
-<body>
-
-<framv-canvas style="width:100vw;height:100vh">
-  <!-- Video on the left -->
-  <div style="left:40px;top:40px">
-    <framv-video width="800" height="600" fps="30" duration="4" controls>
-      <style>
-        @keyframes fadeSlide{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-        @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
-      </style>
-      <div style="width:800px;height:600px;background:linear-gradient(135deg,#1a1a2e,#16213e);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px">
-        <h1 style="color:#ff79c6;font-size:64px;animation:fadeSlide 0.6s ease both">framv</h1>
-        <div style="width:16px;height:16px;background:#50fa7b;border-radius:50%;animation:pulse 2s infinite"></div>
+  <head>
+    <meta charset="utf-8" />
+    <title>framv</title>
+    <style>
+      body {
+        margin: 0;
+        background: #0d0d0d;
+      }
+    </style>
+  </head>
+  <body>
+    <framv-canvas style="width:100vw;height:100vh">
+      <!-- Video on the left -->
+      <div style="left:40px;top:40px">
+        <framv-video width="800" height="600" fps="30" duration="4" controls>
+          <style>
+            @keyframes fadeSlide {
+              from {
+                opacity: 0;
+                transform: translateY(20px);
+              }
+              to {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+            @keyframes pulse {
+              0%,
+              100% {
+                transform: scale(1);
+              }
+              50% {
+                transform: scale(1.05);
+              }
+            }
+          </style>
+          <div style="width:800px;height:600px;background:linear-gradient(135deg,#1a1a2e,#16213e);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px">
+            <h1 style="color:#ff79c6;font-size:64px;animation:fadeSlide 0.6s ease both">framv</h1>
+            <div style="width:16px;height:16px;background:#50fa7b;border-radius:50%;animation:pulse 2s infinite"></div>
+          </div>
+        </framv-video>
       </div>
-    </framv-video>
-  </div>
 
-  <!-- Sheet on the right -->
-  <div style="left:900px;top:40px;width:500px">
-    <framv-sheet sortable filterable>
-      <table>
-        <thead><tr><th>Product</th><th>Price</th><th>Stock</th></tr></thead>
-        <tbody>
-          <tr><td>Widget A</td><td>29.99</td><td>150</td></tr>
-          <tr><td>Gadget B</td><td>49.99</td><td>85</td></tr>
-          <tr><td>Tool C</td><td>15.50</td><td>320</td></tr>
-        </tbody>
-      </table>
-    </framv-sheet>
-  </div>
-</framv-canvas>
+      <!-- Sheet on the right -->
+      <div style="left:900px;top:40px;width:500px">
+        <framv-sheet sortable filterable>
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Widget A</td>
+                <td>29.99</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>Gadget B</td>
+                <td>49.99</td>
+                <td>85</td>
+              </tr>
+              <tr>
+                <td>Tool C</td>
+                <td>15.50</td>
+                <td>320</td>
+              </tr>
+            </tbody>
+          </table>
+        </framv-sheet>
+      </div>
+    </framv-canvas>
 
-<script src="https://cdn.jsdelivr.net/npm/@framv/core@0.1/dist/bundle.iife.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@framv/video@0.1/dist/bundle.iife.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@framv/sheet@0.1/dist/bundle.iife.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@framv/canvas@0.1/dist/bundle.iife.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/@framv/core@0.1/dist/bundle.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@framv/video@0.1/dist/bundle.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@framv/sheet@0.1/dist/bundle.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@framv/canvas@0.1/dist/bundle.iife.js"></script>
+  </body>
 </html>
 ```
 
@@ -283,6 +324,7 @@ Wraps a standard HTML `<table>`. Adds sorting (click headers), filtering, formul
 **Formula bar supports:** `=SUM(A2:A10)`, `=AVG(B:B)`, `=MAX(C1:C50)`, `=MIN(...)`, `=COUNT(...)`
 
 **Rules:**
+
 - Always include `<thead>` with `<th>` elements (required for sorting).
 - Numbers can be plain (no commas — the table is data-first, formatting is CSS).
 - Use `sortable` and `filterable` attributes for interactive tables.
@@ -394,20 +436,23 @@ Children are absolutely positioned via CSS `left`/`top`.
 
 These third-party CDN libraries work well inside framv components. Load them before framv scripts:
 
-| Library | CDN | Use case |
-|---------|-----|----------|
-| GSAP | `cdn.jsdelivr.net/npm/gsap` | Advanced animations inside `<framv-video>` (GSAP timelines are captured) |
-| anime.js | `cdn.jsdelivr.net/npm/animejs` | Lightweight JS animations |
-| Chart.js | `cdn.jsdelivr.net/npm/chart.js` | Charts inside documents/images |
-| Three.js | `cdn.jsdelivr.net/npm/three` | 3D content in videos |
-| D3 | `cdn.jsdelivr.net/npm/d3` | Data visualizations |
-| PapaParse | `cdn.jsdelivr.net/npm/papaparse` | CSV parsing with `<framv-sheet>` |
+| Library   | CDN                              | Use case                                                                 |
+| --------- | -------------------------------- | ------------------------------------------------------------------------ |
+| GSAP      | `cdn.jsdelivr.net/npm/gsap`      | Advanced animations inside `<framv-video>` (GSAP timelines are captured) |
+| anime.js  | `cdn.jsdelivr.net/npm/animejs`   | Lightweight JS animations                                                |
+| Chart.js  | `cdn.jsdelivr.net/npm/chart.js`  | Charts inside documents/images                                           |
+| Three.js  | `cdn.jsdelivr.net/npm/three`     | 3D content in videos                                                     |
+| D3        | `cdn.jsdelivr.net/npm/d3`        | Data visualizations                                                      |
+| PapaParse | `cdn.jsdelivr.net/npm/papaparse` | CSV parsing with `<framv-sheet>`                                         |
 
 GSAP example inside `<framv-video>`:
+
 ```html
 <framv-video width="800" height="600" fps="30" duration="3" controls>
   <div id="box" style="width:100px;height:100px;background:#ff79c6;border-radius:16px"></div>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <script>gsap.to("#box", { x: 400, duration: 2, ease: "power2.inOut" });</script>
+  <script>
+    gsap.to("#box", { x: 400, duration: 2, ease: "power2.inOut" });
+  </script>
 </framv-video>
 ```
